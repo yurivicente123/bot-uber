@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Assistente Driver</string>
+    <string name="accessibility_service_label">Assistente de Corrida Inteligente</string>
+    <string name="accessibility_service_description">Analisa informações de corridas na tela para fornecer recomendações em tempo real via overlay.</string>
+</resources>
